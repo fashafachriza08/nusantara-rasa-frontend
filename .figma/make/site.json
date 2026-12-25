@@ -1,0 +1,10 @@
+{
+  "description": "Browse traditional Indonesian dishes, place food orders, and book tables with ease, while restaurant staff manage menus and reservations from an admin dashboard.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
